@@ -1,0 +1,14 @@
+{
+  "name": "iex-wpd-digitizer",
+  "version": "1.0.0",
+  "description": "Offline batch digitizer for IEX demand/supply curve images using the WebPlotDigitizer engine",
+  "main": "iex_wpd_batch.js",
+  "scripts": {
+    "digitize": "node iex_wpd_batch.js --config config.json --input ./iex_plots --out ./digitized"
+  },
+  "license": "AGPL-3.0",
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  }
+}

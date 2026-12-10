@@ -1,0 +1,36 @@
+{
+  "_comment": "All keys are optional - these are the defaults for IEX DAM BuySellCurve charts. Copy to config.json and change only what you need.",
+
+  "layout": "iex",
+  "iex": {
+    "yMin": 0,
+    "yMax": 10000,
+    "yGridCount": 11,
+    "xStepOverrides": {},
+    "markerTolerancePx": 4
+  },
+
+  "series": [
+    { "name": "Buy",  "type": "demand", "color": [0, 0, 255], "dominant": "b", "dominantMargin": 60 },
+    { "name": "Sell", "type": "supply", "color": [255, 0, 0], "dominant": "r", "dominantMargin": 60 }
+  ],
+
+  "dataBounds": { "xMin": 0, "xMax": null, "yMin": 0, "yMax": 10000 },
+  "minSaturation": 45,
+  "minComponentPixels": 6,
+  "algorithm": { "xStep": 2, "yStep": 2, "bidirectional": true },
+  "onCurveRadiusPx": 1,
+  "isolationRadiusPx": 12,
+  "monotonic": true,
+  "monotonicTolerancePx": 1.5,
+
+  "priceGrid": { "start": 0, "stop": 10000, "step": 25 },
+
+  "outputs": {
+    "perImageCsv": true,
+    "combinedCsv": true,
+    "combinedGrid": true,
+    "overlay": "warn",
+    "wpdProject": "warn"
+  }
+}
